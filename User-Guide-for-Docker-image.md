@@ -12,6 +12,3 @@ docker run --rm \
     --env "FB_COOKIES=cookies_here" \
     -it jackblk/fb-adlist-remover:latest -c 10
 ```
-
-ghcr.io/jackblk/fb-adlist-remover:latest
-jackblk/fb-adlist-remover:latest

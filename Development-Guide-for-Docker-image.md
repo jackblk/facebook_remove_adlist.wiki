@@ -15,6 +15,21 @@ docker build --rm \
     .
 ```
 
+## Test
+
+```bash
+docker run --rm -it \
+    --env "FB_EMAIL=abc" \
+    --env "FB_APP_PASSWORD=def" \
+    ghcr.io/jackblk/fb-adlist-remover:latest del-ad -c 10
+
+docker run --rm -it \
+    --env "FB_EMAIL=abc" \
+    --env "FB_APP_PASSWORD=def" \
+    ghcr.io/jackblk/fb-adlist-remover:latest all
+```
+
+
 ## Push
 
 ```bash
